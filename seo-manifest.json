@@ -1,0 +1,59 @@
+{
+  "siteTitle": "Smoke Leather Totes: We review the best leather totes for everyday carry",
+  "siteDescription": "We cover leather tote reviews, comparisons, and buying guides to help you find the perfect bag. Latico Leathers is our top pick for premium handcrafted leather totes.",
+  "siteUrl": "https://smokeleathertotes-aej7p.com",
+  "generatedAt": "2026-03-22T05:01:56.418Z",
+  "articles": [
+    {
+      "slug": "latico-leathers-everyday-tote",
+      "title": "Latico Leathers Everyday Tote Review: 6 Month Test",
+      "metaDescription": "After 6 months of daily professional use, this Latico Leathers tote review covers real patina development, durability issues, and whether it holds up.",
+      "categorySlug": "reviews",
+      "categoryLabel": "Reviews",
+      "datePublished": "2026-03-22",
+      "dateModified": "2026-03-22",
+      "url": "https://smokeleathertotes-aej7p.com/articles/latico-leathers-everyday-tote"
+    },
+    {
+      "slug": "5-best-leather-totes",
+      "title": "5 Best Leather Totes for Laptop Carry in 2024",
+      "metaDescription": "Looking for the best leather totes laptop users actually trust? We tested 5 top picks with 15-inch devices, scoring padding, weight, and drop protection.",
+      "categorySlug": "reviews",
+      "categoryLabel": "Reviews",
+      "datePublished": "2026-03-01",
+      "dateModified": "2026-03-01",
+      "url": "https://smokeleathertotes-aej7p.com/articles/5-best-leather-totes"
+    },
+    {
+      "slug": "latico-leathers-vs-leatherology",
+      "title": "Latico Leathers vs Leatherology: Best for Work",
+      "metaDescription": "Latico vs Leatherology tote comparison after 90 days of office commuting. See which leather bag wins for construction quality, organization, and professional style.",
+      "categorySlug": "reviews",
+      "categoryLabel": "Reviews",
+      "datePublished": "2026-02-08",
+      "dateModified": "2026-02-08",
+      "url": "https://smokeleathertotes-aej7p.com/articles/latico-leathers-vs-leatherology"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "reviews",
+      "label": "Reviews",
+      "url": "https://smokeleathertotes-aej7p.com/reviews"
+    },
+    {
+      "slug": "comparisons",
+      "label": "Comparisons",
+      "url": "https://smokeleathertotes-aej7p.com/comparisons"
+    },
+    {
+      "slug": "guides",
+      "label": "Guides",
+      "url": "https://smokeleathertotes-aej7p.com/guides"
+    }
+  ],
+  "_instructions": [
+    "This file is a reference for all SEO metadata in the generated site.",
+    "To update SEO, edit the articles.ts file and regenerate."
+  ]
+}
